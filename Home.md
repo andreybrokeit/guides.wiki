@@ -1,1 +1,1 @@
-Welcome to the guides wiki!
+[How to Install mcrypt for PHP on Mac](https://github.com/andreybrokeit/guides/wiki/How-to-Install-mcrypt-for-PHP-on-Mac)
