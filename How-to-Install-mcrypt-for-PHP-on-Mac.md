@@ -49,12 +49,12 @@ cd ../php/ext/mcrypt/
 ```
 You should get a result similar to this:
 
-_Configuring for:_
-_PHP Api Version: 20090626_
-_Zend Module Api No: 20090626_
-_Zend Extension Api No: 220090626_
-_configure.in:3: warning: prefer named diversions_
-_configure.in:3: warning: prefer named diversions_
+Configuring for:  
+PHP Api Version: 20090626  
+Zend Module Api No: 20090626  
+Zend Extension Api No: 220090626  
+configure.in:3: warning: prefer named diversions  
+configure.in:3: warning: prefer named diversions
 
 If you get error that Autoconf is not found, you will need to fix it in the next step. Otherwise you are ready to configure it.
 
