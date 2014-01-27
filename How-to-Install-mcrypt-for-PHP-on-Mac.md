@@ -5,4 +5,4 @@ Recently I was working with Wordpress Syndication feature and needed to test it 
 Get and Install Xcode. You will need it to compile PHP you about to download. [Xcode @Apple](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12).
 Open Xcode's Preference Window and select Downloads. Install _Command Line Tools_.
 
-![Xcode Command Tool Installation](https://raw.github.com/andreybrokeit/guides/blob/master/xcode-install-command-line-tools.png)
+![Xcode Command Tool Installation](https://github.com/andreybrokeit/guides/blob/master/xcode-install-command-line-tools.png)
