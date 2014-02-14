@@ -12,7 +12,7 @@ Wait until it restarts and you hear a third chime. Then repeat for a fourth time
 Hold the Command (Apple) key and the “s” key to go into the single user mode.
 Mount system, change group membership:
 
-`mount -uw /`
-`launchctl load /System/Library/LaunchDaemons/com.apple.DirectoryServices.plist`
-`dscl . -append /Groups/admin GroupMembership username`
+`mount -uw /`  
+`launchctl load /System/Library/LaunchDaemons/com.apple.DirectoryServices.plist`  
+`dscl . -append /Groups/admin GroupMembership username`  
 `reboot`
