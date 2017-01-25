@@ -28,3 +28,25 @@ We’re almost done. Let’s make new-origin the default remote, which will dire
 And rename new-origin to just origin, so that it becomes the default remote:
 
 <pre><code>git remote rename new-origin origin</code></pre>
+
+
+OR if you need to duplicate
+
+Mirroring a repository
+
+Create a bare clone of the repository.
+
+<pre><code>git clone --bare https://github.com/exampleuser/old-repository.git</code></pre>
+
+Mirror-push to the new repository.
+
+<pre><code>cd old-repository.git
+git push --mirror https://github.com/exampleuser/new-repository.git
+</code></pre>
+
+Remove the temporary local repository you created in step 1.
+
+<pre><code>
+cd ..
+rm -rf old-repository.git
+</code></pre>
