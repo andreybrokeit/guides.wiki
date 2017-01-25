@@ -1,30 +1,30 @@
 1. Fetch all of the remote branches and tags from the existing repository to local index:
 
-<pre><code><pre><code>git fetch origin</code></pre></code></pre>
+<pre><code>git fetch origin</code></pre>
 
 2. Check for missing branches. You can only migrate code that is physically present in local copies:
 
-<pre><code><pre><code>git branch -a</code></pre></code></pre>
+<pre><code>git branch -a</code></pre>
 
 All the "remotes/origin/<branch name>" are missing and could be added like so:
 
-<pre><code><pre><code>
+<pre><code>
 git checkout -b develop origin/develop
 git checkout -b release/0.1 origin/release/0.1
-</code></pre></code></pre>
+</code></pre>
 
 3. Let’s use the SSH-cloned URL of our new repository to create a new remote in our existing local repository by executing the following command:
-<pre><code><pre><code>git remote add new-origin git@github.com:zzz/zzz.git</code></pre></code></pre>
+<pre><code>git remote add new-origin git@github.com:zzz/zzz.git</code></pre>
 
 This will give us two remotes for the existing repository: the original one (named origin, connected to the existing remote host) and a new one (named new-origin, connected to the new host).
 
-<pre><code><pre><code>git push --all new-origin
-git push --tags new-origin</code></pre></code></pre>
+<pre><code>git push --all new-origin
+git push --tags new-origin</code></pre>
 
 We’re almost done. Let’s make new-origin the default remote, which will direct all future commits to the new repository that we have just pushed to. To do this, remove the old repository remote:
 
-<pre><code><pre><code>git remote rm origin</code></pre></code></pre>
+<pre><code>git remote rm origin</code></pre>
 
 And rename new-origin to just origin, so that it becomes the default remote:
 
-<pre><code><pre><code>git remote rename new-origin origin</code></pre></code></pre>
+<pre><code>git remote rename new-origin origin</code></pre>
