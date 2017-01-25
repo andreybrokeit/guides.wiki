@@ -18,16 +18,12 @@ git checkout -b release/0.1 origin/release/0.1
 
 This will give us two remotes for the existing repository: the original one (named origin, connected to the existing remote host) and a new one (named new-origin, connected to the new host).
 
-<pre><code><pre><code>
-git push --all new-origin
-git push --tags new-origin
-</code></pre></code></pre>
+<pre><code><pre><code>git push --all new-origin
+git push --tags new-origin</code></pre></code></pre>
 
 We’re almost done. Let’s make new-origin the default remote, which will direct all future commits to the new repository that we have just pushed to. To do this, remove the old repository remote:
 
-<pre><code><pre><code>
-git remote rm origin
-</code></pre></code></pre>
+<pre><code><pre><code>git remote rm origin</code></pre></code></pre>
 
 And rename new-origin to just origin, so that it becomes the default remote:
 
