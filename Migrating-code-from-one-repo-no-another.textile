@@ -29,10 +29,10 @@ And rename new-origin to just origin, so that it becomes the default remote:
 
 <pre><code>git remote rename new-origin origin</code></pre>
 
-
+<b>
 OR if you need to duplicate
 
-Mirroring a repository
+Mirroring a repository</b>
 
 Create a bare clone of the repository.
 
